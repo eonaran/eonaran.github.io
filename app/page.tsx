@@ -4,7 +4,7 @@ import { PercolationIllustration } from "./percolation-illustration";
 const journalPapers = [
   {
     year: "2026",
-    title: "How reliable is the published record in probability? A retrospective audit of 200 papers by AI models",
+    title: "How reliable is the published record in probability? A retrospective audit of 200 published papers by AI models",
     authors: "Efe Onaran",
     venue: "Preprint",
     links: [["pdf", "/how-reliable-is-the-published-record-in-probability.pdf"]],
