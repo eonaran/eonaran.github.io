@@ -9,6 +9,7 @@ const journalPapers = [
     venue: "Preprint",
     links: [
       ["pdf", "/how-reliable-is-the-published-record-in-probability.pdf"],
+      ["DOI: 10.5281/zenodo.25027650", "https://doi.org/10.5281/zenodo.25027650"],
       ["Supplementary material (table, instructions and script)", "/probability-audit-supplementary-material-2026-12-09.zip"],
     ],
   },
