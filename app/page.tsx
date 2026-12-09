@@ -7,7 +7,10 @@ const journalPapers = [
     title: "How reliable is the published record in probability? A retrospective audit of 200 published papers by AI models",
     authors: "Efe Onaran",
     venue: "Preprint",
-    links: [["pdf", "/how-reliable-is-the-published-record-in-probability.pdf"]],
+    links: [
+      ["pdf", "/how-reliable-is-the-published-record-in-probability.pdf"],
+      ["Supplementary material (table, instructions and script)", "/probability-audit-supplementary-material-2026-12-09.zip"],
+    ],
   },
   {
     year: "2026",
