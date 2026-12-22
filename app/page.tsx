@@ -201,10 +201,11 @@ export default function Home() {
         <section className="content-section" id="papers">
           <h2>Papers</h2>
           <p>
-            I recently had AI models audit the three papers marked “Corrections” below,
-            and I am posting their notes to help readers of these papers. According to the
-            notes, the main results stand, with small changes to some statements. The
-            notes are AI-written, and I have not fully checked them.
+            After AI systems became good at finding errors in proofs, I had them audit my
+            three published mathematical papers, marked “Corrections” below. I am posting
+            the resulting notes to help readers of these papers. According to the notes,
+            the main results stand, with small changes to some statements. The notes are
+            AI-written, and I have not fully checked them.
           </p>
           <h3>Journal articles and preprints</h3>
           <ol className="publication-list">
