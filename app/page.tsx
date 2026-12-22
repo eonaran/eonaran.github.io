@@ -29,6 +29,7 @@ const journalPapers = [
     links: [
       ["journal", "https://doi.org/10.1007/s41468-026-00248-w"],
       ["arXiv", "https://arxiv.org/abs/2410.22611"],
+      ["Corrections", "/corrections-ising-disks.pdf"],
     ],
   },
   {
@@ -39,6 +40,7 @@ const journalPapers = [
     links: [
       ["journal", "https://doi.org/10.1214/26-EJP1496"],
       ["arXiv", "https://arxiv.org/abs/2310.17775"],
+      ["Corrections", "/corrections-dynamic-point-processes.pdf"],
     ],
   },
   {
@@ -50,6 +52,7 @@ const journalPapers = [
     links: [
       ["journal", "https://doi.org/10.1214/22-AAP1912"],
       ["arXiv", "https://arxiv.org/abs/2202.02766"],
+      ["Corrections", "/corrections-spatial-birth-death-processes.pdf"],
     ],
   },
   {
@@ -197,6 +200,13 @@ export default function Home() {
 
         <section className="content-section" id="papers">
           <h2>Papers</h2>
+          <p>
+            The three papers marked “Corrections” below were written before I began using
+            AI models in my research. I have since had such models audit them, and I am
+            posting their notes to help readers of these papers. According to the notes,
+            the main results stand, with small changes to some statements. The notes are
+            AI-written, and I have not fully checked them.
+          </p>
           <h3>Journal articles and preprints</h3>
           <ol className="publication-list">
             {journalPapers.map((paper) => (
