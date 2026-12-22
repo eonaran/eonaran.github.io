@@ -202,7 +202,7 @@ export default function Home() {
           <h2>Papers</h2>
           <p>
             After AI systems became good at finding errors in proofs, I had them audit my
-            three published mathematical papers, marked “Corrections” below. I am posting
+            three previously published mathematical papers, marked “Corrections” below. I am posting
             the resulting notes to help readers of these papers. According to the notes,
             the main results stand, with small changes to some statements. The notes are
             AI-written, and I have not fully checked them.
